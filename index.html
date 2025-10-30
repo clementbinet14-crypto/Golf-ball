@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Golf ball — Balles d'Occasion Premium</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="site-header">
+        <div class="container nav">
+            <a href="#home" class="brand">Golf ball</a>
+            <nav class="menu" aria-label="Navigation principale">
+                <a href="#home">Accueil</a>
+                <a href="#produits">Produits</a>
+                <a href="#avis">Avis</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <button class="menu-toggle" aria-label="Ouvrir le menu">☰</button>
+            <div class="cart-wrapper">
+                <button class="cart-btn" aria-label="Voir le panier">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" aria-live="polite">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="home">
+        <section class="hero section">
+            <div class="container hero-inner">
+                <h1 class="hero-title"><span>Balles</span> d'Occasion Premium</h1>
+                <p class="hero-sub">Qualité triée et prix maîtrisés. Un style sobre, une performance sûre.</p>
+                <div class="hero-cta">
+                    <a class="btn btn-dark" href="#produits">Voir les produits</a>
+                    <a class="btn btn-light" href="#apropos">En savoir plus</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="produits" class="section products">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Nos Produits</h2>
+                    <p>Une sélection simple, claire et efficace, pour tous les niveaux.</p>
+                </div>
+                <div class="grid">
+                    <article class="card">
+                        <div class="card-media tone-blue" aria-hidden="true"></div>
+                        <div class="card-body">
+                            <h3 class="product-title">Premium</h3>
+                            <p>État excellent, sensations et trajectoire régulières.</p>
+                            <div class="card-foot">
+                                <span class="product-price price">2,00€</span>
+                                <button class="link product-btn">Ajouter</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-media tone-green" aria-hidden="true"></div>
+                        <div class="card-body">
+                            <h3 class="product-title">Standard</h3>
+                            <p>Bon état, parfait pour l'entraînement et les parcours loisir.</p>
+                            <div class="card-foot">
+                                <span class="product-price price">1,50€</span>
+                                <button class="link product-btn">Ajouter</button>
+                            </div>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <div class="card-media tone-warm" aria-hidden="true"></div>
+                        <div class="card-body">
+                            <h3 class="product-title">Vrac</h3>
+                            <p>Mélange pour volume et répétitions à coût minimal.</p>
+                            <div class="card-foot">
+                                <span class="product-price price">0,80€</span>
+                                <button class="link product-btn">Ajouter</button>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section id="avis" class="section testimonials">
+            <div class="container">
+                <div class="section-head">
+                    <h2>Avis clients</h2>
+                    <p>Ils jouent nos balles. Leur retour compte.</p>
+                </div>
+                <div class="t-slider" aria-roledescription="carousel">
+                    <figure class="t-item active">
+                        <blockquote>Des balles impeccables pour l'entraînement. Le prix est top et la constance au rendez-vous.</blockquote>
+                        <figcaption>— Lucas M.</figcaption>
+                    </figure>
+                    <figure class="t-item">
+                        <blockquote>Service rapide, sélection propre. J'ai économisé sans sacrifier le touché.</blockquote>
+                        <figcaption>— Camille R.</figcaption>
+                    </figure>
+                    <figure class="t-item">
+                        <blockquote>Très bon compromis pour reprendre la confiance sur le fairway. Je recommande.</blockquote>
+                        <figcaption>— Antoine B.</figcaption>
+                    </figure>
+                    <div class="t-dots" role="tablist">
+                        <button class="dot active" aria-label="Témoignage 1"></button>
+                        <button class="dot" aria-label="Témoignage 2"></button>
+                        <button class="dot" aria-label="Témoignage 3"></button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="section contact">
+            <div class="container two-cols">
+                <div>
+                    <h2>Contact</h2>
+                    <p>Une question, un besoin spécifique ? Écrivez-nous.</p>
+                    <div class="stack">
+                        <p>📧 <a href="mailto:clement.binet14@gmail.com">clement.binet14@gmail.com</a></p>
+                        <p>📱 07 81 91 57 57</p>
+                        <p>📍 France</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div class="cart-panel" aria-hidden="true">
+      <div class="cart-panel-inner">
+        <div class="cart-header">
+          <strong>Panier</strong>
+          <button class="cart-close" aria-label="Fermer le panier">×</button>
+        </div>
+        <ul class="cart-items"></ul>
+        <div class="cart-total">Total : <span class="cart-total-value">0,00€</span></div>
+        <button class="btn btn-dark cart-checkout">Valider & Payer</button>
+        <div class="cart-step cart-review">
+          <table class="cart-recap-table" style="width:100%;display:none;margin-bottom:14px;">
+            <thead><tr><th>Produit</th><th>Qté</th><th>PU</th><th>Total</th></tr></thead>
+            <tbody class="cart-recap-body"></tbody>
+          </table>
+          <button class="btn btn-dark cart-next" style="display:none;">Continuer vers le paiement</button>
+        </div>
+        <form class="cart-payment-form" style="display:none;margin-top:18px;">
+          <div class="form-head"><strong>Paiement sécurisé</strong></div>
+          <div class="form-desc">Vos informations restent confidentielles et chiffrées <span style='font-size:14px;color:#16a34a;margin-left:4px;'>🔒</span></div>
+          <label>Nom sur la carte&nbsp;:<input type="text" name="cbname" required autocomplete="cc-name"/></label>
+          <label>Numéro&nbsp;:<input type="text" name="cbnum" required maxlength="19" pattern="[0-9 ]{16,19}" autocomplete="cc-number" placeholder="1234 5678 9012 3456"/></label>
+          <label>Date expiration&nbsp;:<input type="text" name="cbexp" required maxlength="5" placeholder="MM/AA" autocomplete="cc-exp" pattern="[0-9]{2}/[0-9]{2}"/></label>
+          <label>CVC&nbsp;:<input type="text" name="cbcvc" required maxlength="4" pattern="[0-9]{3,4}" autocomplete="cc-csc"/></label>
+          <div class="form-msg"></div>
+          <button type="submit" class="btn btn-dark" style="margin-top:9px;">Payer</button>
+        </form>
+      </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <span class="brand">Golf ball</span>
+            <nav class="menu mini" aria-label="Pied de page">
+                <a href="#home">Accueil</a>
+                <a href="#produits">Produits</a>
+                <a href="#avis">Avis</a>
+                <a href="#contact">Contact</a>
+            </nav>
+            <small>© 2025. Tous droits réservés.</small>
+        </div>
+    </footer>
+
+    <button class="to-top" aria-label="Remonter en haut">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
